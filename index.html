@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attikarsh Gautam — Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== Preloader / Welcome ===== -->
+    <div id="preloader">
+      <img
+        src="C:\Users\attik\OneDrive\Desktop\Projects\Portfolio 2.0\Portfolio 3\Logo.png"
+        alt=""
+        class="pl-logo"
+      />
+      <div class="pl-word" id="preloadWord"></div>
+      <div class="pl-bar"><div class="pl-bar-fill" id="preloadFill"></div></div>
+      <div class="pl-pct" id="preloadPct">0%</div>
+    </div>
+
+    <!-- ===== Interactive particles (react to mouse) ===== -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- ===== Custom cursor ===== -->
+    <div id="cursorGlow"></div>
+    <div id="cursorDot"></div>
+    <div id="cursorRing"></div>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar">
+      <div class="brand">
+        <img
+          src="C:\Users\attik\OneDrive\Desktop\Projects\Portfolio 2.0\Portfolio 3\Logo.png"
+          alt="logo"
+          width="85"
+          height="85"
+        />
+        Attikarsh Gautam
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Education</a>
+
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="close-btn" id="closeMenuBtn" aria-label="Close menu">
+        ✕
+      </button>
+      <a href="#home" class="menu-link">Home</a>
+      <a href="#about" class="menu-link">About</a>
+      <a href="#skills" class="menu-link">Skills</a>
+      <a href="#work" class="menu-link">Projects</a>
+      <a href="#experience" class="menu-link">Education</a>
+      <a href="#contact" class="menu-link">Contact</a>
+    </div>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <canvas id="starCanvas"></canvas>
+      <div class="hero-content">
+        <div class="hero-role">
+          <span id="roleText"></span><span class="cursor">&nbsp;</span>
+        </div>
+        <div class="hero-heading-row">
+          <h1>Hello, I'm <span class="accent">Attikarsh Gautam</span></h1>
+        </div>
+        <p>
+          Main complex ideas ko seamless, high-impact web experiences mein
+          badalta hoon — modern, scalable aur tez applications jo sach mein
+          farak laati hain.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View My Work</a>
+          <a href="Attikarsh gautam.pdf" class="btn btn-secondary">My Resume</a>
+        </div>
+        <div class="social-row">
+          <a href="https://x.com/attikarsh" aria-label="Twitter">𝕏</a>
+          <a
+            href="https://www.linkedin.com/in/attikarsh-gautam-682049372?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            aria-label="LinkedIn"
+            >in</a
+          >
+          <a
+            href="https://www.instagram.com/attikarshgautamx14?igsh=eHQ4Z3VqbjV0bWRv"
+            aria-label="Instagram"
+            >◎</a
+          >
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img
+          src="C:\Users\attik\OneDrive\Desktop\Projects\Portfolio 2.0\Portfolio 3\my photo.png"
+          alt="Attikarsh Gautam"
+        />
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-card reveal">
+          <div class="avatar"><img src="my photo.png" alt="Profile" /></div>
+          <div class="info">
+            <h2>Attikarsh Gautam</h2>
+            <div class="role">Software Developer</div>
+
+            <div class="stat-row">
+              <div class="stat-box">
+                <div class="label">Experience</div>
+                <div class="value">Fresher</div>
+              </div>
+              <div class="stat-box">
+                <div class="label">Specialty</div>
+                <div class="value">Full Stack</div>
+              </div>
+              <div class="stat-box">
+                <div class="label">Focus</div>
+                <div class="value">UI &amp; UX</div>
+              </div>
+            </div>
+            <div class="about-actions">
+              <a href="#work" class="btn btn-light">View Projects</a>
+              <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-desc reveal">
+          <h3>About Me</h3>
+          <p>
+            I am a B.Tech student specializing in Computer Science (Data Science
+            & AI). Combines analytical skills with creative expertise in web
+            designing, digital creation, and data management using MS Excel.
+            Eager to contribute to innovative projects and gain practical
+            industry experience. Skilled at translating complex data and
+            creative concepts into visually appealing, user-friendly digital
+            designs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="skills" id="skills">
+      <h2 class="reveal">My Skills</h2>
+      <div class="sub reveal">Modern Applications | Modern Technologies</div>
+      <div class="skills-track" id="skillsTrack"></div>
+    </section>
+
+    <!-- ===== Work ===== -->
+    <section class="work" id="work">
+      <h2 class="reveal">My Work</h2>
+      <div class="project-track" id="projectTrack"></div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="experience" id="experience">
+      <h2 class="reveal">My Education</h2>
+
+      <div class="exp-track reveal">
+        <div class="exp-card" id="expCard">
+          <h4 id="expRole">High School (10th)</h4>
+          <div class="meta" id="expMeta">V.L.B.H.S School</div>
+          <p id="expDesc">2022-2023</p>
+        </div>
+
+        <div class="exp-line">
+          <div class="track-bg"></div>
+          <div class="track-fill" id="expFill"></div>
+          <input
+            type="range"
+            id="expSlider"
+            min="0"
+            max="4"
+            step="1"
+            value="0"
+            aria-label="Drag to see experience timeline"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-wrap">
+        <div class="astro reveal" id="astroFloat">
+          <img src="Astro.png" alt="Astronaut illustration" />
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <h3>Let's Work Together</h3>
+          <div class="field">
+            <label>Name <span class="req">*</span></label>
+            <input type="text" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="field">
+            <label>Email <span class="req">*</span></label>
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+          <div class="field">
+            <label>Service Needed <span class="req">*</span></label>
+            <select name="service" required>
+              <option value="">Something in mind?</option>
+              <option>Web Development</option>
+              <option>UI/UX Design</option>
+              <option>API Development</option>
+              <option>Consulting</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Idea <span class="req">*</span></label>
+            <textarea
+              name="idea"
+              placeholder="Enter your idea"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </section>
+
+    <div class="music-widget">
+      <span class="hint">Wanna play music while scrolling?</span>
+      <button id="musicBtn" aria-label="Toggle music">▶</button>
+    </div>
+
+    <footer>© 2026 Attikarsh Gautam. All Rights Reserved.</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
